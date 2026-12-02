@@ -13,5 +13,7 @@ for (const doc of docs) {
     await page.goto(`/iframe.html?id=${doc.id}&viewMode=docs`)
     await expect(page.locator('#storybook-docs h1').first()).toBeVisible()
     expect(errors).toEqual([])
+    // 마크다운 표가 표로 그려졌는지 (| --- | 같은 원문이 보이면 실패)
+    await expect(page.locator('#storybook-docs')).not.toContainText(/\|\s*-{3}/)
   })
 }

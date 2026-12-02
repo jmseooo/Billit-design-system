@@ -8,11 +8,6 @@ const preview: Preview = {
     layout: 'centered',
     controls: { expanded: true },
     a11y: { test: 'error' },
-    options: {
-      storySort: {
-        order: ['소개', '기초', ['색상', '글자', '간격과 모서리', '효과'], '컴포넌트', '패턴', '문구 규칙', '접근성 현황', '기여 방법'],
-      },
-    },
   },
   decorators: [
     (Story, ctx) =>

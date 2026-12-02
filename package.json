@@ -54,6 +54,7 @@
     "http-server": "^14.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "remark-gfm": "^4.0.1",
     "storybook": "^11.0.0",
     "style-dictionary": "^5.8.0",
     "typescript": "^5.9.3",
