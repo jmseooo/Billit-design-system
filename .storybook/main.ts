@@ -18,7 +18,7 @@ const config: StorybookConfig = {
       order: ['시작하기', ['소개', '기여 방법'], '기초', ['색상', '글자', '간격과 모서리', '효과'], '컴포넌트', '패턴', ['개요', '예시'], '가이드', ['문구 규칙', '접근성 현황']],
     },
   ],
-  // GitHub Pages(https://<계정>.github.io/billit-design-system/) 하위 경로에서도 동작
+  // GitHub Pages(https://jmseooo.github.io/Billit-design-system/) 하위 경로에서도 동작
   viteFinal: async (cfg) => ({ ...cfg, base: './' }),
 }
 export default config

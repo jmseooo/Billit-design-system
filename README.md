@@ -1,9 +1,12 @@
 # Billit Design System
 
+[![문서 보기](https://img.shields.io/badge/문서-Storybook-FF4785?logo=storybook&logoColor=white)](https://jmseooo.github.io/Billit-design-system/)
+[![CI](https://github.com/jmseooo/Billit-design-system/actions/workflows/ci.yml/badge.svg)](https://github.com/jmseooo/Billit-design-system/actions/workflows/ci.yml)
+
 여행 경비를 함께 기록하고 정산하는 서비스 **Billit**의 디자인 시스템입니다.
 Figma 변수·스타일을 **토큰**으로 옮기고, 토큰만 사용해 **React 컴포넌트**와 **문서(Storybook)** 를 만듭니다.
 
-- 📖 문서: `https://<계정>.github.io/billit-design-system/` (GitHub Pages 설정 후)
+- 📖 **문서 사이트: https://jmseooo.github.io/Billit-design-system/** — 색상·글자·컴포넌트 미리보기와 사용 규칙은 여기서 보세요
 - 🎨 기준: Figma (변수 이름은 토큰의 `$description` 에 기록)
 
 ## 구성
