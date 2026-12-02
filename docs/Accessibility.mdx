@@ -1,0 +1,27 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="접근성 현황" />
+
+# 접근성 현황
+
+모든 스토리는 `npm test`에서 [axe](https://github.com/dequelabs/axe-core) 검사를 받습니다.
+아래는 **Figma 색 그대로**여서 글자 대비 기준(WCAG 2.1 AA, 일반 글자 4.5:1)을 넘지 못하는 조합입니다.
+디자인 결정이 나기 전까지 테스트가 허용하며(`tests/a11y-known-issues.json`), **목록에 없는 새 문제는 테스트가 실패**합니다.
+
+| 쓰는 곳 | 글자 | 배경 | 대비 | 기준 |
+|---|---|---|---|---|
+| Button primary 글자 | White `#FFFFFF` | 60 `#4C9BC5` | 3.08 : 1 | 4.5 : 1 |
+| TabBar 비활성 탭 | Gray 004 `#B9BBC0` | White | 1.92 : 1 | 4.5 : 1 |
+| TextField 도움말 | Gray 005 `#8E8F93` | Gray 001 `#F4F5F7` | 2.96 : 1 | 4.5 : 1 |
+| TextField 에러 문구 | alert_dark `#FF6262` | Gray 001 | 2.68 : 1 | 4.5 : 1 |
+| Toast 에러 | alert_dark | Gray 002 `#EBEDEF` | 2.49 : 1 | 4.5 : 1 |
+| ResultCard 참여불가 제목 | alert_dark | error_bg `#FFE7E8` | 2.48 : 1 | 4.5 : 1 |
+| ResultCard 보조 정보 · 날짜 | Gray 004 | 10 `#F1FAFF` | 1.81 : 1 | 4.5 : 1 |
+
+> 비활성 상태(회색 버튼 등)는 WCAG에서 대비 기준 예외입니다. 위 목록은 모두 **활성 정보**입니다.
+
+## 고칠 때
+
+1. Figma에서 색을 정하고, `tokens/color.json`을 바꿉니다.
+2. `tests/a11y-known-issues.json`에서 해당 줄을 지웁니다.
+3. `npm test` 로 확인합니다.

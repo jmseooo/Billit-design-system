@@ -1,0 +1,258 @@
+{
+  "color": {
+    "primitive": {
+      "blue": {
+        "10": {
+          "$type": "color",
+          "$value": "#F1FAFF",
+          "$description": "Figma 10"
+        },
+        "30": {
+          "$type": "color",
+          "$value": "#9DDCFF",
+          "$description": "Figma 30"
+        },
+        "40": {
+          "$type": "color",
+          "$value": "#73CEFF",
+          "$description": "Figma 40"
+        },
+        "60": {
+          "$type": "color",
+          "$value": "#4C9BC5",
+          "$description": "Figma 60"
+        },
+        "80": {
+          "$type": "color",
+          "$value": "#2D6A8A",
+          "$description": "Figma 80"
+        },
+        "90": {
+          "$type": "color",
+          "$value": "#20526D",
+          "$description": "Figma 90"
+        }
+      },
+      "gray": {
+        "001": {
+          "$type": "color",
+          "$value": "#F4F5F7",
+          "$description": "Figma Gray 001"
+        },
+        "002": {
+          "$type": "color",
+          "$value": "#EBEDEF",
+          "$description": "Figma Gray 002"
+        },
+        "003": {
+          "$type": "color",
+          "$value": "#D8DADE",
+          "$description": "Figma Gray 003"
+        },
+        "004": {
+          "$type": "color",
+          "$value": "#B9BBC0",
+          "$description": "Figma Gray 004"
+        },
+        "005": {
+          "$type": "color",
+          "$value": "#8E8F93",
+          "$description": "Figma Gray 005"
+        },
+        "006": {
+          "$type": "color",
+          "$value": "#616367",
+          "$description": "Figma Gray 006"
+        },
+        "007": {
+          "$type": "color",
+          "$value": "#47484C",
+          "$description": "Figma Gray 007"
+        },
+        "008": {
+          "$type": "color",
+          "$value": "#292C2D",
+          "$description": "Figma Gray 008"
+        }
+      },
+      "black": {
+        "$type": "color",
+        "$value": "#1A1A1A",
+        "$description": "Figma Black"
+      },
+      "white": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "Figma White"
+      },
+      "red": {
+        "light": {
+          "$type": "color",
+          "$value": "#FF9090",
+          "$description": "Figma alert"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#FF6262",
+          "$description": "Figma alert_dark"
+        },
+        "bg": {
+          "$type": "color",
+          "$value": "#FFE7E8",
+          "$description": "Figma error_bg"
+        }
+      },
+      "teal": {
+        "gradient-end": {
+          "$type": "color",
+          "$value": "#43A0BF",
+          "$description": "Figma text_gr 끝 색"
+        }
+      },
+      "yellow": {
+        "kakao": {
+          "$type": "color",
+          "$value": "#FFE925",
+          "$description": "Figma primitive-color-yellow-kakao"
+        }
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.primitive.black}",
+        "$description": "본문·제목 기본"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.008}",
+        "$description": "강조 본문, 상태바"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.006}",
+        "$description": "보조 설명"
+      },
+      "label": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.007}",
+        "$description": "체크 항목 라벨"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.005}",
+        "$description": "도움말"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.004}",
+        "$description": "비활성·플레이스홀더 보조"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.primitive.white}",
+        "$description": "어두운 배경 위 글자"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.primitive.blue.90}",
+        "$description": "하이라이트 카드 제목"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.primitive.red.dark}",
+        "$description": "에러 문구"
+      }
+    },
+    "bg": {
+      "page": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.001}",
+        "$description": "입력 화면 배경"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{color.primitive.white}",
+        "$description": "카드·팝업"
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "{color.primitive.blue.10}",
+        "$description": "선택 가능한 결과 카드"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.primitive.red.bg}",
+        "$description": "에러 결과 카드"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "rgba(26, 26, 26, 0.6)",
+        "$description": "팝업 뒤 어둡게"
+      },
+      "toast": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.002}",
+        "$description": "토스트"
+      },
+      "tooltip": {
+        "$type": "color",
+        "$value": "{color.primitive.blue.80}",
+        "$description": "말풍선"
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.002}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.003}",
+        "$description": "구글 로그인 버튼 테두리"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.primitive.blue.30}",
+        "$description": "입력 중"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.primitive.red.light}",
+        "$description": "입력 에러"
+      }
+    },
+    "action": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.primitive.blue.60}",
+        "$description": "주요 버튼"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.001}",
+        "$description": "보조 버튼"
+      },
+      "dark": {
+        "$type": "color",
+        "$value": "{color.primitive.black}",
+        "$description": "검정 버튼(팝업 확정)"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.003}",
+        "$description": "비활성 버튼"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.primitive.blue.40}",
+        "$description": "체크박스 선택"
+      },
+      "unselected": {
+        "$type": "color",
+        "$value": "{color.primitive.gray.002}",
+        "$description": "체크박스 기본"
+      }
+    }
+  }
+}

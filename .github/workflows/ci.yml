@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run tokens
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm run build-storybook
+      - run: npx playwright install --with-deps chromium
+      # 기준 화면 이미지는 macOS에서 찍어 글꼴 렌더링이 리눅스와 다름 → CI에서는 화면 비교를 건너뛰고
+      # 접근성·문서 페이지 검사만 실행. 화면 비교는 PR 올리기 전 로컬에서 `npm test`.
+      - run: npx playwright test --ignore-snapshots
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: playwright-report

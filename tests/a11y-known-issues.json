@@ -1,0 +1,12 @@
+{
+  "$comment": "Figma 색 그대로라 대비 기준(WCAG AA 4.5:1)을 못 넘는 조합. 디자인 결정 전까지 테스트가 허용하고, 목록에 없는 새 위반은 실패시킴. 고치면 여기서 지울 것. 문서: docs/Accessibility.mdx",
+  "colorContrast": [
+    { "fg": "#ffffff", "bg": "#4c9bc5", "ratio": 3.08, "where": "Button primary 글자" },
+    { "fg": "#b9bbc0", "bg": "#ffffff", "ratio": 1.92, "where": "TabBar 비활성 탭" },
+    { "fg": "#8e8f93", "bg": "#f4f5f7", "ratio": 2.96, "where": "TextField 도움말" },
+    { "fg": "#ff6262", "bg": "#f4f5f7", "ratio": 2.68, "where": "TextField 에러 문구" },
+    { "fg": "#ff6262", "bg": "#ebedef", "ratio": 2.49, "where": "Toast 에러" },
+    { "fg": "#ff6262", "bg": "#ffe7e8", "ratio": 2.48, "where": "ResultCard 참여불가 제목" },
+    { "fg": "#b9bbc0", "bg": "#f1faff", "ratio": 1.81, "where": "ResultCard 보조 정보·날짜" }
+  ]
+}

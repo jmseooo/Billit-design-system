@@ -1,0 +1,62 @@
+{
+  "name": "@billit/design-system",
+  "version": "0.1.0",
+  "description": "Billit 디자인 시스템 — 디자인 토큰, React 컴포넌트, 문서",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist",
+    "tokens",
+    "build"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./tokens.css": "./build/css/tokens.css",
+    "./styles.css": "./dist/billit-design-system.css",
+    "./tokens": "./build/ts/tokens.js",
+    "./fonts.css": "./dist/fonts.css"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "build": "npm run tokens && vite build && tsc -p tsconfig.build.json && node scripts/copy-fonts.mjs",
+    "typecheck": "tsc --noEmit",
+    "storybook": "storybook dev -p 6106",
+    "build-storybook": "npm run tokens && storybook build -o storybook-static",
+    "test": "playwright test",
+    "test:update": "playwright test --update-snapshots",
+    "changeset": "changeset",
+    "release": "npm run build && changeset publish"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@changesets/cli": "^3.1.0",
+    "@playwright/test": "^1.65.2",
+    "@storybook/addon-a11y": "^11.0.0",
+    "@storybook/addon-docs": "^11.0.0",
+    "@storybook/react-vite": "^11.0.0",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "http-server": "^14.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.0",
+    "style-dictionary": "^5.8.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1"
+  }
+}

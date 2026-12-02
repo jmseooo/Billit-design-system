@@ -1,0 +1,43 @@
+{
+  "shadow": {
+    "inner-glow": {
+      "$type": "shadow",
+      "$description": "Figma blur — 버튼 안쪽 빛",
+      "$value": {
+        "inset": true,
+        "color": "#FFFFFF99",
+        "offsetX": "0px",
+        "offsetY": "0px",
+        "blur": "40px",
+        "spread": "0px"
+      }
+    },
+    "light": {
+      "$type": "shadow",
+      "$description": "Figma light sh — 카드 외곽",
+      "$value": {
+        "color": "#C8CEE399",
+        "offsetX": "0px",
+        "offsetY": "0px",
+        "blur": "2px",
+        "spread": "0px"
+      }
+    }
+  },
+  "gradient": {
+    "text": {
+      "$type": "gradient",
+      "$description": "Figma text_gr — 제목 그라데이션(왼→오)",
+      "$value": [
+        {
+          "color": "{color.primitive.gray.008}",
+          "position": 0
+        },
+        {
+          "color": "{color.primitive.teal.gradient-end}",
+          "position": 1
+        }
+      ]
+    }
+  }
+}

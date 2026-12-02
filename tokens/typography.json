@@ -1,0 +1,294 @@
+{
+  "font": {
+    "family": {
+      "base": {
+        "$type": "fontFamily",
+        "$value": [
+          "SUIT",
+          "Pretendard",
+          "sans-serif"
+        ]
+      }
+    }
+  },
+  "typography": {
+    "title-3": {
+      "bold": {
+        "$description": "Figma Typography/Title 3/Bold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "24px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 700
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.334
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "-0.023em",
+          "$description": "Figma -2.3%"
+        }
+      }
+    },
+    "heading-1": {
+      "semibold": {
+        "$description": "Figma Typography/Heading 1/Semibold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "22px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 600
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.364
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "-0.0194em",
+          "$description": "Figma -1.94%"
+        }
+      }
+    },
+    "heading-2": {
+      "semibold": {
+        "$description": "Figma Typography/Heading 2/Semibold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "20px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 600
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.4
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "-0.012em",
+          "$description": "Figma -1.2%"
+        }
+      }
+    },
+    "headline-1": {
+      "semibold": {
+        "$description": "Figma Typography/Headline 1/Semibold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "18px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 600
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.445
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "-0.0002em",
+          "$description": "Figma -0.02%"
+        }
+      }
+    },
+    "body-1": {
+      "semibold": {
+        "$description": "Figma Typography/Body 1/Semibold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "16px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 600
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.5
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0057em",
+          "$description": "Figma 0.57%"
+        }
+      },
+      "medium": {
+        "$description": "Figma Typography/Body 1/Medium",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "16px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 500
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.5
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0057em",
+          "$description": "Figma 0.57%"
+        }
+      }
+    },
+    "body-2": {
+      "semibold": {
+        "$description": "Figma Typography/Body 2/Semibold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "15px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 600
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.467
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0096em",
+          "$description": "Figma 0.96%"
+        }
+      },
+      "medium": {
+        "$description": "Figma Typography/Body 2/Medium",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "15px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 500
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.467
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0096em",
+          "$description": "Figma 0.96%"
+        }
+      }
+    },
+    "label-1": {
+      "semibold": {
+        "$description": "Figma Typography/Label 1/Semibold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "14px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 600
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.429
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0145em",
+          "$description": "Figma 1.45%"
+        }
+      },
+      "medium": {
+        "$description": "Figma Typography/Label 1/Medium",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "14px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 500
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.429
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0145em",
+          "$description": "Figma 1.45%"
+        }
+      }
+    },
+    "caption-1": {
+      "semibold": {
+        "$description": "Figma Typography/Caption 1/Semibold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "12px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 600
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.334
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0252em",
+          "$description": "Figma 2.52%"
+        }
+      }
+    },
+    "caption-2": {
+      "semibold": {
+        "$description": "Figma Typography/Caption 2/Semibold",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "11px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 600
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.273
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0311em",
+          "$description": "Figma 3.11%"
+        }
+      },
+      "medium": {
+        "$description": "Figma Typography/Caption 2/Medium",
+        "font-size": {
+          "$type": "dimension",
+          "$value": "11px"
+        },
+        "font-weight": {
+          "$type": "fontWeight",
+          "$value": 500
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 1.273
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "0.0311em",
+          "$description": "Figma 3.11%"
+        }
+      }
+    }
+  }
+}

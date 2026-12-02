@@ -1,0 +1,33 @@
+{
+  "radius": {
+    "0": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "체크박스"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "말풍선·안내 박스"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "입력칸·카드·토스트"
+    },
+    "14": {
+      "$type": "dimension",
+      "$value": "14px",
+      "$description": "버튼"
+    },
+    "30": {
+      "$type": "dimension",
+      "$value": "30px",
+      "$description": "팝업"
+    }
+  }
+}

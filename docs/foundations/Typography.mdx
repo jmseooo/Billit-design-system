@@ -1,0 +1,14 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+import { TypographyTable } from '../TokenBlocks'
+
+<Meta title="기초/글자" />
+
+# 글자
+
+글꼴은 **SUIT**입니다. Figma의 Typography 스타일 이름을 그대로 씁니다.
+
+- 자간은 Figma에서 **%** 단위입니다. 코드에서는 같은 비율의 `em`으로 옮겼습니다 (예: 0.57% → `0.0057em`).
+- 굵기는 **SemiBold(600)** 가 기본, 입력값과 라벨은 **Medium(500)** 을 씁니다.
+- 화면 제목은 `text_gr` 그라데이션(Gray 008 → #43A0BF)을 씁니다 — `<Text gradient>` 또는 `.bl-gradient`.
+
+<TypographyTable />

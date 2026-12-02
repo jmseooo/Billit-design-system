@@ -1,0 +1,39 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="소개" />
+
+# Billit 디자인 시스템
+
+여행 경비를 함께 기록하고 정산하는 서비스 **Billit**의 디자인 기준을 한곳에 모은 저장소입니다.
+Figma에 정의된 변수와 스타일을 **토큰**으로 옮기고, 그 토큰만 사용해서 **컴포넌트**를 만들었습니다.
+
+## 구성
+
+| 구분 | 내용 | 위치 |
+|---|---|---|
+| 토큰 | 색 · 글자 · 간격 · 모서리 · 효과 (W3C DTCG JSON) | `tokens/` |
+| 생성 결과 | CSS 변수 `--billit-*`, TypeScript 상수 | `build/` (자동 생성) |
+| 컴포넌트 | Button, TextField, Checkbox, Header, TabBar, Toast, Tooltip, Dialog, StepIndicator, ResultCard, InfoBox, Text | `src/components/` |
+| 문서 | 지금 보고 있는 사이트 | `docs/`, `*.stories.tsx` |
+
+## 기준
+
+- **Figma가 기준입니다.** 코드의 값은 Figma 변수 이름을 설명(`$description`)으로 함께 기록합니다.
+- **토큰만 씁니다.** 컴포넌트 CSS에 `#4C9BC5` 같은 값을 직접 쓰지 않고 `var(--billit-color-action-primary)`를 씁니다.
+- **화면 크기는 375 × 812** (iPhone 13 기준 Figma 프레임)입니다.
+
+## 사용하기
+
+```bash
+npm install @billit/design-system
+```
+
+```tsx
+import '@billit/design-system/fonts.css' // SUIT 폰트 (선택)
+import '@billit/design-system/styles.css' // 토큰 + 컴포넌트 스타일
+import { Button } from '@billit/design-system'
+
+<div className="bl-root">
+  <Button>이 여행 참여하기</Button>
+</div>
+```
